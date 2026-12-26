@@ -1,7 +1,7 @@
 %define _use_weak_usergroup_deps 1
 
 Name:           freerouter
-Version:        26.12.24
+Version:        26.12.25
 Release:        1%{?dist}
 Summary:        Free, open source router OS process
 
